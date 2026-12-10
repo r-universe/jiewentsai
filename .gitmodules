@@ -8,6 +8,12 @@
 [submodule "birtRcpp"]
 	path = birtRcpp
 	url = https://github.com/jiewenTsai/birtRcpp
+[submodule "jaba.ir"]
+	path = jaba.ir
+	url = https://github.com/jiewenTsai/jaba.ir
+[submodule "jaba.torch"]
+	path = jaba.torch
+	url = https://github.com/jiewenTsai/jaba.torch
 [submodule "kitDesign"]
 	path = kitDesign
 	url = https://github.com/jiewenTsai/kitDesign
@@ -26,6 +32,9 @@
 [submodule "kitverse"]
 	path = kitverse
 	url = https://github.com/jiewenTsai/kitverse
+[submodule "lumos"]
+	path = lumos
+	url = https://github.com/jiewenTsai/lumos
 [submodule "tppcm"]
 	path = tppcm
 	url = https://github.com/jiewenTsai/tppcm
